@@ -128,3 +128,8 @@ always expand the team size as time goes on.
 Agile methodology promotes flexibility and adaptation.
 Building a community will help gather feedback and guage interest in the game from all 
 types of players. Meanwhile regular updates will keep players engaged
+
+![Screenshot 2024-07-05 204023](https://github.com/tovvie/201.2/assets/150100375/49cbc3a5-6b80-47ee-9d5b-9eb2347a186f)
+![IMG_9128](https://github.com/tovvie/201.2/assets/150100375/a1a39998-b398-4af9-91dd-52e2e1df7a05)
+![IMG_9127](https://github.com/tovvie/201.2/assets/150100375/54b1582f-16bd-439d-997e-aa565a13b9f3)
+![IMG_9126](https://github.com/tovvie/201.2/assets/150100375/4a0d04fa-01f2-40fe-9c84-7505b8603447)
